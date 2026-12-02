@@ -52,7 +52,7 @@
       <h2 data-i18n="common.come-funziona.come-funziona">Come funziona</h2>
       <ol class="contact-steps">
         <li><span>1</span><div><strong data-i18n="contact.contatti.compili-il-modulo">Compili il modulo</strong><small data-i18n="contact.contatti.bastano-nome-email-e">Bastano nome, email e due righe su di te.</small></div></li>
-        <li><span>2</span><div><strong data-i18n="contact.contatti.si-apre-la-tua">Si apre la tua posta</strong><small data-i18n="contact.contatti.il-messaggio-e-gia">Il messaggio è già pronto: ti basta premere "Invia".</small></div></li>
+        <li><span>2</span><div><strong data-i18n="contact.contatti.lo-inviamo-noi">Lo inviamo noi</strong><small data-i18n="contact.contatti.il-messaggio-ci-arriva">Il messaggio ci arriva direttamente: non devi aprire la posta.</small></div></li>
         <li><span>3</span><div><strong data-i18n="contact.contatti.ti-rispondiamo">Ti rispondiamo</strong><small data-i18n="contact.contatti.ti-spieghiamo-come-entrare">Ti spieghiamo come entrare, partecipare o proporre un talk.</small></div></li>
       </ol>
       <p class="contact-flyer"><a data-i18n="contact.contatti.scarica-il-volantino-di" href="../assets/volantini/volantino-next-level.pdf" download>Scarica il volantino di Next Level (PDF)</a></p>
@@ -80,11 +80,19 @@
       <div class="form-success" id="form-success" role="status" tabindex="-1">
         <div class="success-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <div>
-          <strong data-i18n="contact.contatti.grazie-ci-siamo-quasi">Grazie, ci siamo quasi.</strong>
-          <p data-i18n="contact.contatti.si-aprira-il-tuo">Si aprirà il tuo programma di posta con il messaggio già pronto: ti basta premere "Invia". Se non si apre, scrivici a <a href="mailto:desilvestrisluca@gmail.com">desilvestrisluca@gmail.com</a>.</p>
+          <strong data-i18n="contact.contatti.grazie-messaggio-inviato">Grazie, messaggio inviato!</strong>
+          <p data-i18n="contact.contatti.abbiamo-ricevuto-la-tua">Abbiamo ricevuto la tua richiesta e ti risponderemo via email il prima possibile.</p>
           <div class="success-actions">
-            <a data-i18n="contact.contatti.apri-di-nuovo-la" class="copy-email" id="reopen-mail" href="#">Apri di nuovo la posta</a>
             <button data-i18n="contact.contatti.copia-indirizzo-email" type="button" class="copy-email copy-email--ghost" id="copy-email">Copia indirizzo email</button>
+          </div>
+        </div>
+      </div>
+      <div class="form-error" id="form-error" role="alert" tabindex="-1">
+        <div>
+          <strong data-i18n="contact.contatti.invio-non-riuscito">Invio non riuscito</strong>
+          <p data-i18n="contact.contatti.non-siamo-riusciti-a">Non siamo riusciti a inviare il messaggio. Riprova tra poco, oppure scrivici a <a href="mailto:desilvestrisluca@gmail.com">desilvestrisluca@gmail.com</a>.</p>
+          <div class="success-actions">
+            <a data-i18n="contact.contatti.invia-con-la-tua" class="copy-email" id="fallback-mail" href="#">Invia con la tua posta</a>
           </div>
         </div>
       </div>

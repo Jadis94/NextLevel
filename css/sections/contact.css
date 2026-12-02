@@ -42,6 +42,10 @@ form .btn:disabled{opacity:.7;cursor:progress}
 
 /* Messaggio mostrato dopo l'invio */
 .form-success{display:none;gap:1rem;align-items:flex-start;padding:1.2rem;border-radius:14px;background:var(--navy);color:var(--gold);border-left:4px solid var(--gold);outline:none}
+.form-error{display:none;padding:1.2rem;border-radius:14px;background:#fdecea;color:#5c1410;border-left:4px solid #b3261e;outline:none}
+.form-error p{margin:.4rem 0 .9rem;font-size:.92rem}
+.form-error a:not(.copy-email){color:#8a1c14;font-weight:700}
+.form-error .copy-email{background:#b3261e;border-color:#b3261e;color:#fff!important}
 .success-icon{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--gold);display:grid;place-items:center}
 .success-icon svg{width:1.3rem;height:1.3rem;fill:none;stroke:var(--navy);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .form-success p{margin:.4rem 0 .9rem;font-size:.92rem;color:rgba(255,255,255,.85)}

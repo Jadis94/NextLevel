@@ -82,26 +82,6 @@ msgid "home.home.una-rete-di-professionisti"
 msgstr "A network of professionals and future professionals. We organise networking and training events, inside and outside the university, for students, graduating students, graduates and early-career workers."
 
 #: index.html
-msgid "home.home.aria-label-personalizza-il-sito"
-msgstr "Personalise the site"
-
-#: index.html
-msgid "home.home.sono"
-msgstr "I am…"
-
-#: index.html
-msgid "home.home.uno-studente-o-neolavoratore"
-msgstr "a student or early-career worker"
-
-#: index.html
-msgid "home.home.un-professionista"
-msgstr "a professional"
-
-#: index.html
-msgid "home.home.un-universita-o-un"
-msgstr "a university or a company"
-
-#: index.html
 msgid "home.home.entra-nella-community"
 msgstr "Join the community"
 
@@ -520,7 +500,7 @@ msgstr "How it works"
 
 #: index.html
 msgid "home.privacy.il-modulo-contatti-non"
-msgstr "The contact form does not store data on the site: when you submit it, your email program opens with a pre-filled email addressed to the controller. The message is handled by your email provider and by ours. This site does not use profiling cookies or analytics tools."
+msgstr "The contact form does not store data on the site: when you submit it, the message is forwarded by email to the controller's address through the FormSubmit service (formsubmit.co), which acts as a technical provider and processes the data only to deliver the message. If sending fails you can use your own email program. This site does not use profiling cookies or analytics tools."
 
 #: index.html
 msgid "home.privacy.iscrizione-agli-eventi"
@@ -544,7 +524,7 @@ msgstr "Disclosure of data"
 
 #: index.html
 msgid "home.privacy.i-dati-non-sono"
-msgstr "Data is neither sold nor disseminated. It may be accessed only by authorised persons of the association and by the technical service providers (email) needed for its management."
+msgstr "Data is neither sold nor disseminated. It may be accessed only by authorised persons of the association and by the technical service providers (email and contact form forwarding) needed for its management."
 
 #: index.html
 msgid "home.privacy.i-tuoi-diritti"
@@ -747,12 +727,12 @@ msgid "contact.contatti.bastano-nome-email-e"
 msgstr "Your name, email and a couple of lines about you are enough."
 
 #: pages/contatti.html
-msgid "contact.contatti.si-apre-la-tua"
-msgstr "Your email program opens"
+msgid "contact.contatti.lo-inviamo-noi"
+msgstr "We send it for you"
 
 #: pages/contatti.html
-msgid "contact.contatti.il-messaggio-e-gia"
-msgstr "The message is already written: just press \"Send\"."
+msgid "contact.contatti.il-messaggio-ci-arriva"
+msgstr "The message reaches us directly: no need to open your email program."
 
 #: pages/contatti.html
 msgid "contact.contatti.ti-rispondiamo"
@@ -827,16 +807,24 @@ msgid "contact.contatti.invia-messaggio"
 msgstr "Send message"
 
 #: pages/contatti.html
-msgid "contact.contatti.grazie-ci-siamo-quasi"
-msgstr "Thank you, almost there."
+msgid "contact.contatti.grazie-messaggio-inviato"
+msgstr "Thank you, message sent!"
 
 #: pages/contatti.html
-msgid "contact.contatti.si-aprira-il-tuo"
-msgstr "Your email program will open with the message already written: just press \"Send\". If it does not open, write to us at <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>. The message is written in Italian."
+msgid "contact.contatti.abbiamo-ricevuto-la-tua"
+msgstr "We have received your request and will reply by email as soon as possible. The message is written in Italian."
 
 #: pages/contatti.html
-msgid "contact.contatti.apri-di-nuovo-la"
-msgstr "Open email again"
+msgid "contact.contatti.invio-non-riuscito"
+msgstr "Sending failed"
+
+#: pages/contatti.html
+msgid "contact.contatti.non-siamo-riusciti-a"
+msgstr "We could not send your message. Please try again shortly, or write to us at <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+
+#: pages/contatti.html
+msgid "contact.contatti.invia-con-la-tua"
+msgstr "Send with your email program"
 
 #: pages/contatti.html
 msgid "contact.contatti.copia-indirizzo-email"
@@ -1025,8 +1013,8 @@ msgstr "Add a few more words (at least 10 characters)."
 msgid "js.errConsent"
 msgstr "We need your consent to be able to contact you."
 
-msgid "js.preparing"
-msgstr "Preparing your message…"
+msgid "js.sending"
+msgstr "Sending…"
 
 msgid "js.send"
 msgstr "Send message"
@@ -1053,29 +1041,11 @@ msgstr "A bridge between new generations and the professional world."
 
 # ===== Profili "Sono…" =====
 
-msgid "persona.stud.lead"
-msgstr "Talks by professionals, training and networking opportunities to enter the world of work with more clarity and more contacts."
-
-msgid "persona.stud.cta"
-msgstr "Join our events"
-
 msgid "persona.stud.placeholder"
 msgstr "Tell us what you study or do, and which topics you would like to explore."
 
-msgid "persona.pro.lead"
-msgstr "Join a network of professionals, connect with people from different sectors and, if you wish, share your experience with those just starting out."
-
-msgid "persona.pro.cta"
-msgstr "Join the network"
-
 msgid "persona.pro.placeholder"
 msgstr "Tell us about your role, your sector and how you would like to take part."
-
-msgid "persona.ente.lead"
-msgstr "We bring talks and training by professionals to your university or company, tailored to your students and your people."
-
-msgid "persona.ente.cta"
-msgstr "Let's organise together"
 
 msgid "persona.ente.placeholder"
 msgstr "Tell us who you are and what kind of meeting you have in mind."
@@ -1256,7 +1226,7 @@ msgid "quiz.q.3.a.2"
 msgstr "I love it: it's my moment"
 
 msgid "quiz.q.4.title"
-msgstr "How many people outside your inner circle could you ask for career advice?"
+msgstr "How many people could you ask for advice?"
 
 msgid "quiz.q.4.a.0"
 msgstr "One or two, maybe"

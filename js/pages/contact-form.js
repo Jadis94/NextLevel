@@ -1,13 +1,16 @@
-/* Modulo contatti: controlla i campi e apre il programma di posta con un'email già strutturata */
+/* Modulo contatti: controlla i campi e invia il messaggio via email in automatico (servizio FormSubmit).
+   Se l'invio non riesce, propone di usare il programma di posta con un'email già strutturata. */
 window.NextLevel.ready(function (NL) {
   const form = document.getElementById('contact-form');
   const success = document.getElementById('form-success');
   const submitBtn = document.getElementById('contact-submit');
   const submitText = document.getElementById('contact-submit-text');
-  const reopen = document.getElementById('reopen-mail');
+  const failure = document.getElementById('form-error');
+  const fallback = document.getElementById('fallback-mail');
   const count = document.getElementById('message-count');
   const message = document.getElementById('contact-message');
   const roleSelect = document.getElementById('contact-role');
+  const ENDPOINT = 'https://formsubmit.co/ajax/' + NL.email;
   const SEPARATOR = '━━━━━━━━━━━━━━━━━━━━━━━━━━';
 
   const value = id => document.getElementById(id).value.trim();
@@ -100,19 +103,51 @@ window.NextLevel.ready(function (NL) {
       org: value('contact-org'),
       message: value('contact-message')
     };
-    const url = `mailto:${NL.email}?subject=${encodeURIComponent(buildSubject(data))}&body=${encodeURIComponent(buildBody(data))}`;
-    reopen.href = url;
+    fallback.href = `mailto:${NL.email}?subject=${encodeURIComponent(buildSubject(data))}&body=${encodeURIComponent(buildBody(data))}`;
+    success.style.display = failure.style.display = 'none';
 
     submitBtn.disabled = true;
-    submitText.textContent = NL.t('preparing');
-    setTimeout(() => {
-      location.href = url;
-      submitBtn.disabled = false;
-      submitText.textContent = NL.t('send');
-      success.style.display = 'flex';
-      success.focus();
-    }, 350);
+    submitText.textContent = NL.t('sending');
+    send(data)
+      .then(() => {
+        form.reset();
+        count.textContent = '0 / ' + message.maxLength;
+        success.style.display = 'flex';
+        success.focus();
+      })
+      .catch(() => {
+        failure.style.display = 'block';
+        failure.focus();
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        submitText.textContent = NL.t('send');
+      });
   });
+
+  // Invia i dati a FormSubmit, che li inoltra per email all'indirizzo dell'associazione
+  function send(data) {
+    return fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        _subject: buildSubject(data),
+        _template: 'table',
+        _captcha: 'false',
+        _honey: '',
+        'Nome e cognome': data.name,
+        email: data.email,
+        Telefono: data.phone || '-',
+        Profilo: data.role,
+        'Ente/settore': data.org || '-',
+        Messaggio: data.message,
+        'Consenso privacy': "L'utente ha accettato l'informativa.",
+        'Data invio': new Date().toLocaleString('it-IT', { dateStyle: 'long', timeStyle: 'short' })
+      })
+    }).then(res => res.json().then(body => {
+      if (!res.ok || String(body.success) !== 'true') throw new Error(body.message || 'send failed');
+    }));
+  }
 
   // Pulsante "Copia indirizzo email" nel messaggio di conferma
   document.getElementById('copy-email').addEventListener('click', e => {

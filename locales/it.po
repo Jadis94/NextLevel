@@ -82,26 +82,6 @@ msgid "home.home.una-rete-di-professionisti"
 msgstr "Una rete di professionisti e futuri professionisti. Organizziamo eventi di networking e formazione, dentro e fuori l'università, per studenti, laureandi, laureati e neolavoratori."
 
 #: index.html
-msgid "home.home.aria-label-personalizza-il-sito"
-msgstr "Personalizza il sito"
-
-#: index.html
-msgid "home.home.sono"
-msgstr "Sono…"
-
-#: index.html
-msgid "home.home.uno-studente-o-neolavoratore"
-msgstr "uno studente o neolavoratore"
-
-#: index.html
-msgid "home.home.un-professionista"
-msgstr "un professionista"
-
-#: index.html
-msgid "home.home.un-universita-o-un"
-msgstr "un'università o un'azienda"
-
-#: index.html
 msgid "home.home.entra-nella-community"
 msgstr "Entra nella community"
 
@@ -520,7 +500,7 @@ msgstr "Modalità"
 
 #: index.html
 msgid "home.privacy.il-modulo-contatti-non"
-msgstr "Il modulo contatti non salva i dati sul sito: all'invio si apre il tuo programma di posta con un'email precompilata indirizzata al titolare. Il messaggio è gestito dal tuo fornitore di posta e dal nostro. Questo sito non utilizza cookie di profilazione né strumenti di analisi."
+msgstr "Il modulo contatti non salva i dati sul sito: all'invio il messaggio viene inoltrato via email all'indirizzo del titolare tramite il servizio FormSubmit (formsubmit.co), che agisce come fornitore tecnico e li tratta solo per recapitare il messaggio. Se l'invio non riesce puoi usare il tuo programma di posta. Questo sito non utilizza cookie di profilazione né strumenti di analisi."
 
 #: index.html
 msgid "home.privacy.iscrizione-agli-eventi"
@@ -544,7 +524,7 @@ msgstr "Comunicazione dei dati"
 
 #: index.html
 msgid "home.privacy.i-dati-non-sono"
-msgstr "I dati non sono venduti né diffusi. Possono essere accessibili solo a persone autorizzate dell'associazione e ai fornitori di servizi tecnici (posta elettronica) necessari alla gestione."
+msgstr "I dati non sono venduti né diffusi. Possono essere accessibili solo a persone autorizzate dell'associazione e ai fornitori di servizi tecnici (posta elettronica e inoltro del modulo contatti) necessari alla gestione."
 
 #: index.html
 msgid "home.privacy.i-tuoi-diritti"
@@ -747,12 +727,12 @@ msgid "contact.contatti.bastano-nome-email-e"
 msgstr "Bastano nome, email e due righe su di te."
 
 #: pages/contatti.html
-msgid "contact.contatti.si-apre-la-tua"
-msgstr "Si apre la tua posta"
+msgid "contact.contatti.lo-inviamo-noi"
+msgstr "Lo inviamo noi"
 
 #: pages/contatti.html
-msgid "contact.contatti.il-messaggio-e-gia"
-msgstr "Il messaggio è già pronto: ti basta premere \"Invia\"."
+msgid "contact.contatti.il-messaggio-ci-arriva"
+msgstr "Il messaggio ci arriva direttamente: non devi aprire la posta."
 
 #: pages/contatti.html
 msgid "contact.contatti.ti-rispondiamo"
@@ -827,16 +807,24 @@ msgid "contact.contatti.invia-messaggio"
 msgstr "Invia messaggio"
 
 #: pages/contatti.html
-msgid "contact.contatti.grazie-ci-siamo-quasi"
-msgstr "Grazie, ci siamo quasi."
+msgid "contact.contatti.grazie-messaggio-inviato"
+msgstr "Grazie, messaggio inviato!"
 
 #: pages/contatti.html
-msgid "contact.contatti.si-aprira-il-tuo"
-msgstr "Si aprirà il tuo programma di posta con il messaggio già pronto: ti basta premere \"Invia\". Se non si apre, scrivici a <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+msgid "contact.contatti.abbiamo-ricevuto-la-tua"
+msgstr "Abbiamo ricevuto la tua richiesta e ti risponderemo via email il prima possibile."
 
 #: pages/contatti.html
-msgid "contact.contatti.apri-di-nuovo-la"
-msgstr "Apri di nuovo la posta"
+msgid "contact.contatti.invio-non-riuscito"
+msgstr "Invio non riuscito"
+
+#: pages/contatti.html
+msgid "contact.contatti.non-siamo-riusciti-a"
+msgstr "Non siamo riusciti a inviare il messaggio. Riprova tra poco, oppure scrivici a <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+
+#: pages/contatti.html
+msgid "contact.contatti.invia-con-la-tua"
+msgstr "Invia con la tua posta"
 
 #: pages/contatti.html
 msgid "contact.contatti.copia-indirizzo-email"
@@ -1025,8 +1013,8 @@ msgstr "Aggiungi qualche parola in più (almeno 10 caratteri)."
 msgid "js.errConsent"
 msgstr "Serve il tuo consenso per poterti ricontattare."
 
-msgid "js.preparing"
-msgstr "Preparo il messaggio…"
+msgid "js.sending"
+msgstr "Invio in corso…"
 
 msgid "js.send"
 msgstr "Invia messaggio"
@@ -1053,29 +1041,11 @@ msgstr "Un ponte tra nuove generazioni e mondo professionale."
 
 # ===== Profili "Sono…" =====
 
-msgid "persona.stud.lead"
-msgstr "Speech di professionisti, formazione e occasioni di networking per entrare nel mondo del lavoro con più chiarezza e più contatti."
-
-msgid "persona.stud.cta"
-msgstr "Partecipa agli eventi"
-
 msgid "persona.stud.placeholder"
 msgstr "Raccontaci cosa studi o di cosa ti occupi e quali temi vorresti approfondire."
 
-msgid "persona.pro.lead"
-msgstr "Entra in una rete di professionisti, fai networking con persone di settori diversi e, se vuoi, porta la tua esperienza a chi sta iniziando."
-
-msgid "persona.pro.cta"
-msgstr "Entra nella rete"
-
 msgid "persona.pro.placeholder"
 msgstr "Raccontaci il tuo ruolo, il tuo settore e come vorresti partecipare."
-
-msgid "persona.ente.lead"
-msgstr "Portiamo talk, speech e formazione di professionisti nella tua università o azienda, su misura per i tuoi studenti e le tue persone."
-
-msgid "persona.ente.cta"
-msgstr "Organizziamo insieme"
 
 msgid "persona.ente.placeholder"
 msgstr "Raccontaci chi siete e che tipo di incontro avete in mente."
@@ -1256,7 +1226,7 @@ msgid "quiz.q.3.a.2"
 msgstr "Mi piace: è il mio momento"
 
 msgid "quiz.q.4.title"
-msgstr "A quante persone, fuori dalla tua cerchia, potresti chiedere un consiglio di lavoro?"
+msgstr "A quante persone potresti chiedere consigli?"
 
 msgid "quiz.q.4.a.0"
 msgstr "Una o due, forse"
@@ -1274,7 +1244,7 @@ msgid "quiz.q.5.a.0"
 msgstr "Guardo il telefono e faccio finta di niente"
 
 msgid "quiz.q.5.a.1"
-msgstr "Aspetto che sia lui a farsi avanti"
+msgstr "Aspetto che si faccia avanti"
 
 msgid "quiz.q.5.a.2"
 msgstr "Vado, mi presento e parto con una domanda"

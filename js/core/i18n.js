@@ -112,7 +112,7 @@
     NL.phrases = list('phrase');
 
     Object.keys(NL.personas || {}).forEach(key => {
-      ['lead', 'cta', 'placeholder'].forEach(field => { NL.personas[key][field] = dict[`persona.${key}.${field}`]; });
+      NL.personas[key].placeholder = dict[`persona.${key}.placeholder`];
     });
 
     NL.events = (NL.events || []).map(e => {

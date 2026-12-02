@@ -20,15 +20,9 @@
 @keyframes shine{to{background-position:-200% 0}}
 
 .hero p.lead{max-width:50ch;font-size:1.18rem;opacity:.88;margin-bottom:2.2rem;transition:opacity .25s,transform .25s}
-.hero p.lead.is-swapping{opacity:0;transform:translateY(6px)}
 .hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
 
 /* Selettore "Sono…" */
-.persona-picker{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 1.6rem}
-.persona-question{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--gold);margin-right:.3rem}
-.persona-chip{font:inherit;font-size:.9rem;font-weight:600;color:var(--white);background:rgba(255,255,255,.07);border:1.5px solid rgba(220,193,147,.35);border-radius:999px;padding:.5rem 1rem;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
-.persona-chip:hover{border-color:var(--gold);transform:translateY(-2px)}
-.persona-chip[aria-pressed=true]{background:var(--gold);color:var(--navy);border-color:var(--gold)}
 
 /* Statistiche */
 .stats{display:flex;gap:0;margin-top:3.6rem;flex-wrap:wrap;border-top:1px solid rgba(220,193,147,.25);padding-top:1.6rem}
@@ -69,10 +63,6 @@
   .hero p.lead{font-size:1.04rem;margin-bottom:1.6rem}
 
   /* "Sono…" su una riga a parte, poi i profili affiancati e leggibili */
-  .persona-picker{gap:.5rem;margin-bottom:1.4rem}
-  .persona-question{flex:0 0 100%;margin:0 0 .1rem}
-  .persona-chip{font-size:.84rem;padding:.5rem .9rem;background:rgba(12,31,61,.78)}
-  .persona-chip[aria-pressed=true]{background:var(--gold)}
 
   /* pulsanti a tutta larghezza, uguali tra loro */
   .hero-actions{flex-direction:column;gap:.7rem}

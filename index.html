@@ -38,20 +38,32 @@
 </header>
 
 <main id="contenuto">
+<section class="countdown" id="countdown" aria-labelledby="countdown-label" hidden>
+  <div class="container countdown-inner">
+    <div>
+      <p data-i18n="home.countdown.prossimo-evento" class="countdown-label" id="countdown-label">Prossimo evento</p>
+      <p class="countdown-title" id="countdown-title"></p>
+    </div>
+    <ul data-i18n-aria-label="home.countdown.aria-label-tempo-mancante-al-prossimo" class="countdown-clock" role="timer" aria-label="Tempo mancante al prossimo evento">
+      <li><b id="cd-days">0</b><span data-i18n="home.countdown.giorni">giorni</span></li>
+      <li><b id="cd-hours">00</b><span data-i18n="home.countdown.ore">ore</span></li>
+      <li><b id="cd-minutes">00</b><span data-i18n="home.countdown.minuti">minuti</span></li>
+    </ul>
+    <div class="countdown-actions">
+      <a data-i18n="home.countdown.iscriviti" class="btn btn-primary" id="countdown-register" href="#" target="_blank" rel="noopener noreferrer">Iscriviti <span class="btn-arrow" aria-hidden="true">→</span></a>
+      <a data-i18n="home.countdown.dettagli" class="btn btn-ghost" id="countdown-details" href="#">Dettagli</a>
+    </div>
+  </div>
+</section>
+
 <section class="hero" id="home">
   <div class="container hero-grid">
     <div>
       <span data-i18n="home.home.rete-di-professionisti" class="eyebrow">Rete di professionisti</span>
       <h1 data-i18n="home.home.dove-il-talento-incontra">Dove il talento incontra <em>l'esperienza.</em></h1>
-      <p data-i18n="home.home.una-rete-di-professionisti" class="lead" id="hero-lead">Una rete di professionisti e futuri professionisti. Organizziamo eventi di networking e formazione, dentro e fuori l'università, per studenti, laureandi, laureati e neolavoratori.</p>
-      <div data-i18n-aria-label="home.home.aria-label-personalizza-il-sito" class="persona-picker" role="group" aria-label="Personalizza il sito">
-        <span data-i18n="home.home.sono" class="persona-question">Sono…</span>
-        <button data-i18n="home.home.uno-studente-o-neolavoratore" type="button" class="persona-chip" data-persona="stud" aria-pressed="false">uno studente o neolavoratore</button>
-        <button data-i18n="home.home.un-professionista" type="button" class="persona-chip" data-persona="pro" aria-pressed="false">un professionista</button>
-        <button data-i18n="home.home.un-universita-o-un" type="button" class="persona-chip" data-persona="ente" aria-pressed="false">un'università o un'azienda</button>
-      </div>
+      <p data-i18n="home.home.una-rete-di-professionisti" class="lead">Una rete di professionisti e futuri professionisti. Organizziamo eventi di networking e formazione, dentro e fuori l'università, per studenti, laureandi, laureati e neolavoratori.</p>
       <div class="hero-actions">
-        <a href="pages/contatti.html" class="btn btn-primary"><span data-i18n="home.home.entra-nella-community" id="hero-cta-text">Entra nella community</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
+        <a href="pages/contatti.html" class="btn btn-primary"><span data-i18n="home.home.entra-nella-community">Entra nella community</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
         <a data-i18n="home.home.scopri-cosa-facciamo" href="#cosa-facciamo" class="btn btn-ghost">Scopri cosa facciamo</a>
       </div>
       <div class="stats">
@@ -420,24 +432,6 @@
   </div>
 </section>
 
-<section class="countdown" id="countdown" aria-labelledby="countdown-label" hidden>
-  <div class="container countdown-inner">
-    <div>
-      <p data-i18n="home.countdown.prossimo-evento" class="countdown-label" id="countdown-label">Prossimo evento</p>
-      <p class="countdown-title" id="countdown-title"></p>
-    </div>
-    <ul data-i18n-aria-label="home.countdown.aria-label-tempo-mancante-al-prossimo" class="countdown-clock" role="timer" aria-label="Tempo mancante al prossimo evento">
-      <li><b id="cd-days">0</b><span data-i18n="home.countdown.giorni">giorni</span></li>
-      <li><b id="cd-hours">00</b><span data-i18n="home.countdown.ore">ore</span></li>
-      <li><b id="cd-minutes">00</b><span data-i18n="home.countdown.minuti">minuti</span></li>
-    </ul>
-    <div class="countdown-actions">
-      <a data-i18n="home.countdown.iscriviti" class="btn btn-primary" id="countdown-register" href="#" target="_blank" rel="noopener noreferrer">Iscriviti <span class="btn-arrow" aria-hidden="true">→</span></a>
-      <a data-i18n="home.countdown.dettagli" class="btn btn-ghost" id="countdown-details" href="#">Dettagli</a>
-    </div>
-  </div>
-</section>
-
 <!-- Ticker rimosso temporaneamente
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
@@ -667,7 +661,6 @@
 <script src="js/home/countdown.js"></script>
 <script src="js/core/privacy-dialog.js"></script>
 <script src="js/home/hero-effects.js"></script>
-<script src="js/home/persona.js"></script>
 <script src="js/core/footer.js"></script>
 </body>
 </html>

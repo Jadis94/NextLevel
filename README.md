@@ -71,7 +71,7 @@ js/
     site.js             Indirizzo email, modulo di iscrizione, nomi delle pagine (completa window.NextLevel)
     members.js          Elenco dei membri
     events.js           Struttura degli eventi (id, date, immagini, link): i testi sono in locales/*.po
-    personas.js         Profili "Sono…": scheda e voce del modulo (i testi sono in locales/*.po)
+    personas.js         Profili delle schede "Per te": voce e testo guida del modulo contatti (i testi sono in locales/*.po)
   core/                 Script comuni a tutte le pagine
     lang.js             Sceglie la lingua (va nell'<head>)
     i18n.js             Legge il file .po, riempie la pagina e fornisce NL.ready() e NL.t()
@@ -85,7 +85,6 @@ js/
     tabs.js             Schede della sezione "Per te"
     events.js           Generazione delle card degli eventi (cliccabili)
     hero-effects.js     Animazioni dell'hero e degli elementi interattivi
-    persona.js          Personalizzazione dei contenuti in base al profilo dell'utente
   pages/                Script delle pagine interne
     members.js          Generazione delle card dei membri (membri.html)
     quiz.js             Quiz (domande, punteggio e risultato; testi in locales/*.po, chiavi quiz.*)
@@ -103,7 +102,7 @@ js/
 | Eventi: titolo, descrizione, schede | `locales/*.po`, chiavi `event.<id>.…` |
 | Frasi a rotazione | `locales/*.po`, chiavi `phrase.N` |
 | Indirizzo email di destinazione, modulo di iscrizione | `js/data/site.js` |
-| Testi dei profili "Sono…" | `locales/*.po`, chiavi `persona.<profilo>.…` |
+| Testo guida del modulo contatti per profilo | `locales/*.po`, chiavi `persona.<profilo>.…` |
 | Nuovo testo in una pagina | Aggiungere `data-i18n="chiave"` all'elemento, scrivere il testo italiano nell'HTML (serve se JavaScript non parte) e le due traduzioni nei `.po` |
 | Colori e caratteri tipografici | `css/core/tokens.css` |
 | Volantini scaricabili | Salvare il PDF in `assets/volantini/` e collegarlo dalla pagina desiderata |
@@ -115,7 +114,9 @@ Se la fotografia di un membro non è disponibile, la scheda mostra automaticamen
 
 ### Modulo di contatto
 
-L'invio del modulo apre il programma di posta predefinito dell'utente con un messaggio già compilato e indirizzato all'indirizzo configurato in `js/data/site.js`. Il sito non dispone di un server né memorizza i dati inseriti.
+L'invio del modulo manda il messaggio **automaticamente per email** all'indirizzo configurato in `js/data/site.js`, senza aprire il programma di posta dell'utente. Poiché il sito è statico, l'inoltro è affidato al servizio gratuito [FormSubmit](https://formsubmit.co) (richiesta `POST` a `https://formsubmit.co/ajax/<indirizzo>`); il sito non memorizza i dati inseriti. Se l'invio non riesce (rete assente, servizio non raggiungibile), compare un avviso con un pulsante che apre il programma di posta con il messaggio precompilato.
+
+**Prima attivazione**: al primo invio FormSubmit manda all'indirizzo di destinazione un'email di conferma con un pulsante "Activate Form"; finché non lo si preme i messaggi non vengono recapitati. Il servizio non funziona se la pagina è aperta da file (doppio clic): va provato dal sito pubblicato o da un server locale. Cambiando indirizzo in `site.js` serve una nuova attivazione.
 
 ## Convenzioni di sviluppo
 
