@@ -403,6 +403,22 @@ msgid "home.eventi.scrivici-per-ricevere-gli"
 msgstr "Write to us to get updates →"
 
 #: index.html
+msgid "home.momenti.eyebrow"
+msgstr "Moments"
+
+#: index.html
+msgid "home.momenti.title"
+msgstr "From our <em>meetups.</em>"
+
+#: index.html
+msgid "home.momenti.tutte-le-foto"
+msgstr "All event photos →"
+
+#: index.html
+msgid "home.momenti.label"
+msgstr "Some moments from our meetups"
+
+#: index.html
 msgid "home.faq.domande-frequenti"
 msgstr "Frequently asked questions."
 

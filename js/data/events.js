@@ -5,17 +5,19 @@
      start       inizio con fuso orario, es. '2026-12-04T18:30:00+01:00' (+01:00 inverno, +02:00 estate).
                  Serve per il conto alla rovescia e per sapere se l'evento è futuro o passato.
      end         fine (facoltativa, usata nel file del calendario; se manca si assumono 2 ore)
-     image       banner (facoltativo), da salvare in assets/eventi/
+     image       locandina/banner (facoltativo), da salvare in assets/eventi/locandine/
+                 Le foto di ogni evento stanno in assets/eventi/<id>/ (foto-01.jpeg, foto-02.jpeg, …)
      facts       una voce per ogni scheda informativa, nello stesso ordine dei testi event.<id>.fact.N.…;
                  si indica solo l'indirizzo (url) delle schede che hanno un link
      register    modulo di iscrizione (facoltativo: se manca si usa NextLevel.registerUrl)
    Per un evento passato si possono aggiungere nei .po i paragrafi event.<id>.recap.0, .1, …
-   e qui gallery (lista di percorsi in assets/eventi/) e slides (lista di { label, url }). */
+   e qui gallery (lista di percorsi in assets/eventi/<id>/) e slides (lista di { label, url }). */
 window.NextLevel.events = [
   {
     id: 'aperitivo-introduttivo',
     start: '2026-12-04T18:30:00+01:00',
-    image: 'assets/eventi/aperitivo-4-dicembre.jpg',
+    image: 'assets/eventi/locandine/aperitivo-4-dicembre.jpg',
+    gallery: [1, 2, 3, 5, 6, 7, 8, 9, 10].map(n => `assets/eventi/aperitivo-introduttivo/foto-${String(n).padStart(2, '0')}.jpeg`),
     facts: [
       {},
       { url: 'https://triploroma.it/' },

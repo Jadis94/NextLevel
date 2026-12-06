@@ -1,0 +1,25 @@
+/* MOMENTI: fascia di foto che scorre piano. Le immagini sono piccole (assets/home/) e caricate solo quando servono. */
+.moments{overflow:hidden;padding-bottom:3.5rem}
+.moments-strip{
+  --h:clamp(200px,28vw,300px);
+  position:relative;overflow:hidden;margin-top:.5rem;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+}
+.moments-track{list-style:none;margin:0;padding:0;display:flex;gap:1rem;width:max-content;animation:moments-scroll 70s linear infinite}
+.moments-strip:hover .moments-track,
+.moments-strip:focus-within .moments-track{animation-play-state:paused}
+.moment{flex:none;height:var(--h);border-radius:var(--radius);overflow:hidden;background:var(--navy);box-shadow:0 14px 34px rgba(12,31,61,.14)}
+.moment-l{aspect-ratio:4/3}
+.moment-p{aspect-ratio:3/4}
+.moment img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.moment:hover img{transform:scale(1.04)}
+/* la sequenza è duplicata dallo script: scorrere di metà (più mezzo spazio) dà un giro senza stacchi */
+@keyframes moments-scroll{to{transform:translateX(calc(-50% - .5rem))}}
+.moments-more{display:inline-block;margin-top:1.4rem;font-weight:700;color:var(--wine)}
+/* senza animazione (o senza JavaScript) la fascia si sfoglia con il dito o la rotella */
+@media(prefers-reduced-motion:reduce){
+  .moments-strip{overflow-x:auto;-webkit-mask-image:none;mask-image:none;padding:0 1.2rem 1rem}
+  .moments-track{animation:none}
+  .moment[aria-hidden="true"]{display:none}
+}

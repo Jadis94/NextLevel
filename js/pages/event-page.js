@@ -27,7 +27,7 @@ window.NextLevel.ready(function (NL) {
 
   const recap = past && event.recap ? `<h2>${t('recap')}</h2>${event.recap.map(p => `<p>${p}</p>`).join('')}` : '';
   const gallery = past && event.gallery && event.gallery.length
-    ? `<h2>${t('gallery')}</h2><div class="event-gallery">${event.gallery.map(src => `<img src="${NL.url(src)}" alt="" loading="lazy">`).join('')}</div>` : '';
+    ? `<h2>${t('gallery')}</h2><div class="event-gallery">${event.gallery.map(src => `<button type="button" class="event-photo" data-src="${NL.url(src)}"><img src="${NL.url(src)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
   const slides = past && event.slides && event.slides.length
     ? `<h2>${t('slides')}</h2><ul class="event-slides">${event.slides.map(s => `<li><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.label}</a></li>`).join('')}</ul>` : '';
 
@@ -64,6 +64,35 @@ window.NextLevel.ready(function (NL) {
         </aside>
       </div>
     </section>`;
+
+  /* Lightbox: clic su una foto della galleria per ingrandirla */
+  const photos = Array.from(container.querySelectorAll('.event-photo'));
+  if (photos.length) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'photo-lightbox';
+    dlg.innerHTML = '<button type="button" class="photo-close" aria-label="Chiudi">×</button>' +
+      '<button type="button" class="photo-nav photo-prev" aria-label="Precedente">‹</button><img alt="">' +
+      '<button type="button" class="photo-nav photo-next" aria-label="Successiva">›</button>';
+    document.body.appendChild(dlg);
+    const big = dlg.querySelector('img');
+    let cur = 0;
+    const show = i => { cur = (i + photos.length) % photos.length; big.src = photos[cur].dataset.src; };
+    photos.forEach((b, i) => b.addEventListener('click', () => { show(i); dlg.showModal(); }));
+    dlg.querySelector('.photo-prev').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+    dlg.querySelector('.photo-next').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+    dlg.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') show(cur - 1);
+      if (e.key === 'ArrowRight') show(cur + 1);
+    });
+    let x0 = null;
+    dlg.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener('touchend', e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    });
+    dlg.addEventListener('click', () => dlg.close());
+  }
 
   const calendar = document.getElementById('event-calendar');
   if (calendar) calendar.addEventListener('click', () => NL.downloadIcs(event));
