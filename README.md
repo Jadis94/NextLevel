@@ -114,9 +114,9 @@ Se la fotografia di un membro non è disponibile, la scheda mostra automaticamen
 
 ### Modulo di contatto
 
-L'invio del modulo manda il messaggio **automaticamente per email** all'indirizzo configurato in `js/data/site.js`, senza aprire il programma di posta dell'utente. Poiché il sito è statico, l'inoltro è affidato al servizio gratuito [FormSubmit](https://formsubmit.co) (richiesta `POST` a `https://formsubmit.co/ajax/<indirizzo>`); il sito non memorizza i dati inseriti. Se l'invio non riesce (rete assente, servizio non raggiungibile), compare un avviso con un pulsante che apre il programma di posta con il messaggio precompilato.
+L'invio del modulo manda il messaggio **automaticamente per email** all'indirizzo configurato in `js/data/site.js`, senza aprire il programma di posta dell'utente. Poiché il sito è statico, l'inoltro è affidato al servizio gratuito [Web3Forms](https://web3forms.com) (richiesta `POST` a `https://api.web3forms.com/submit` con la access key definita in `js/pages/contact-form.js`); il sito non memorizza i dati inseriti. Se l'invio non riesce (rete assente, servizio non raggiungibile), compare un avviso con un pulsante che apre il programma di posta con il messaggio precompilato.
 
-**Prima attivazione**: al primo invio FormSubmit manda all'indirizzo di destinazione un'email di conferma con un pulsante "Activate Form"; finché non lo si preme i messaggi non vengono recapitati. Il servizio non funziona se la pagina è aperta da file (doppio clic): va provato dal sito pubblicato o da un server locale. Cambiando indirizzo in `site.js` serve una nuova attivazione.
+**Destinazione**: l'indirizzo che riceve i messaggi è quello associato alla access key sul sito di Web3Forms (non quello di `site.js`); per cambiarlo si crea una nuova chiave e si aggiorna `ACCESS_KEY`. La chiave è pubblica per progettazione. Il servizio può non funzionare se la pagina è aperta da file (doppio clic): va provato dal sito pubblicato o da un server locale.
 
 ## Convenzioni di sviluppo
 

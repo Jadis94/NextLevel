@@ -1,4 +1,4 @@
-/* Modulo contatti: controlla i campi e invia il messaggio via email in automatico (servizio FormSubmit).
+/* Modulo contatti: controlla i campi e invia il messaggio via email in automatico (servizio Web3Forms).
    Se l'invio non riesce, propone di usare il programma di posta con un'email già strutturata. */
 window.NextLevel.ready(function (NL) {
   const form = document.getElementById('contact-form');
@@ -10,7 +10,9 @@ window.NextLevel.ready(function (NL) {
   const count = document.getElementById('message-count');
   const message = document.getElementById('contact-message');
   const roleSelect = document.getElementById('contact-role');
-  const ENDPOINT = 'https://formsubmit.co/ajax/' + NL.email;
+  const ENDPOINT = 'https://api.web3forms.com/submit';
+  // Chiave pubblica di Web3Forms (pensata per stare nel codice del sito): collega il modulo alla casella di destinazione
+  const ACCESS_KEY = 'f125d1a2-00ad-4d6d-a9fd-bac7d820f595';
   const SEPARATOR = '━━━━━━━━━━━━━━━━━━━━━━━━━━';
 
   const value = id => document.getElementById(id).value.trim();
@@ -125,22 +127,22 @@ window.NextLevel.ready(function (NL) {
       });
   });
 
-  // Invia i dati a FormSubmit, che li inoltra per email all'indirizzo dell'associazione
+  // Invia i dati a Web3Forms, che li inoltra per email all'indirizzo dell'associazione
   function send(data) {
     return fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
-        _subject: buildSubject(data),
-        _template: 'table',
-        _captcha: 'false',
-        _honey: '',
+        access_key: ACCESS_KEY,
+        subject: buildSubject(data),
+        from_name: data.name,
+        botcheck: '',
         'Nome e cognome': data.name,
         email: data.email,
         Telefono: data.phone || '-',
         Profilo: data.role,
         'Ente/settore': data.org || '-',
-        Messaggio: data.message,
+        message: data.message,
         'Consenso privacy': "L'utente ha accettato l'informativa.",
         'Data invio': new Date().toLocaleString('it-IT', { dateStyle: 'long', timeStyle: 'short' })
       })

@@ -516,7 +516,7 @@ msgstr "How it works"
 
 #: index.html
 msgid "home.privacy.il-modulo-contatti-non"
-msgstr "The contact form does not store data on the site: when you submit it, the message is forwarded by email to the controller's address through the FormSubmit service (formsubmit.co), which acts as a technical provider and processes the data only to deliver the message. If sending fails you can use your own email program. This site does not use profiling cookies or analytics tools."
+msgstr "The contact form does not store data on the site: when you submit it, the message is forwarded by email to the controller's address through the Web3Forms service (web3forms.com), which acts as a technical provider and processes the data only to deliver the message. If sending fails you can use your own email program. This site does not use profiling cookies or analytics tools."
 
 #: index.html
 msgid "home.privacy.iscrizione-agli-eventi"

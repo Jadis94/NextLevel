@@ -516,7 +516,7 @@ msgstr "Modalità"
 
 #: index.html
 msgid "home.privacy.il-modulo-contatti-non"
-msgstr "Il modulo contatti non salva i dati sul sito: all'invio il messaggio viene inoltrato via email all'indirizzo del titolare tramite il servizio FormSubmit (formsubmit.co), che agisce come fornitore tecnico e li tratta solo per recapitare il messaggio. Se l'invio non riesce puoi usare il tuo programma di posta. Questo sito non utilizza cookie di profilazione né strumenti di analisi."
+msgstr "Il modulo contatti non salva i dati sul sito: all'invio il messaggio viene inoltrato via email all'indirizzo del titolare tramite il servizio Web3Forms (web3forms.com), che agisce come fornitore tecnico e li tratta solo per recapitare il messaggio. Se l'invio non riesce puoi usare il tuo programma di posta. Questo sito non utilizza cookie di profilazione né strumenti di analisi."
 
 #: index.html
 msgid "home.privacy.iscrizione-agli-eventi"
