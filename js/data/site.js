@@ -1,6 +1,6 @@
 /* Impostazioni generali del sito. I testi (frasi, profili, eventi, messaggi) stanno in locales/*.po.
-   Questo file completa window.NextLevel (creato da core/lang.js): va caricato prima degli altri script. */
-window.NextLevel = Object.assign(window.NextLevel || {}, {
+   Questo file completa window.Nexum (creato da core/lang.js): va caricato prima degli altri script. */
+window.Nexum = Object.assign(window.Nexum || {}, {
 
   // Indirizzo che riceve i messaggi del modulo contatti
   email: 'desilvestrisluca@gmail.com',
@@ -17,4 +17,4 @@ window.NextLevel = Object.assign(window.NextLevel || {}, {
 (function (NL, script) {
   const root = new URL('../../', script.src);
   NL.url = path => new URL(path, root).href;
-})(window.NextLevel, document.currentScript);
+})(window.Nexum, document.currentScript);

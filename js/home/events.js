@@ -1,6 +1,6 @@
-/* Genera le card dei prossimi eventi a partire da NextLevel.events (vedi js/data/events.js).
+/* Genera le card dei prossimi eventi a partire da Nexum.events (vedi js/data/events.js).
    Ogni card è interamente cliccabile e porta alla pagina di dettaglio. */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const list = document.getElementById('events-list');
   const upcoming = NL.upcomingEvents();
 

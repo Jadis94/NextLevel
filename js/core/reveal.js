@@ -15,4 +15,4 @@
   };
 
   NL.observeReveal();
-})(window.NextLevel);
+})(window.Nexum);

@@ -5,7 +5,7 @@
 .about-intro p{margin-bottom:1.1rem;font-size:1.07rem;color:#25344f}
 .about-intro p strong{color:var(--navy);font-family:var(--serif);font-size:1.25rem;line-height:1.35;display:block;border-left:3px solid var(--wine);padding-left:1rem;margin-top:1.6rem}
 
-/* Schema Professionisti → Next Level → Chi sta iniziando */
+/* Schema Professionisti → NEXUM → Chi sta iniziando */
 .bridge{background:var(--navy);color:var(--white);border-radius:var(--radius);padding:2.6rem;position:relative;box-shadow:0 30px 60px rgba(12,31,61,.25);overflow:hidden}
 .bridge::before{content:"";position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--wine),var(--gold))}
 .bridge::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:34px solid rgba(220,193,147,.07)}

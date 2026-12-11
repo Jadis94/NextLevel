@@ -1,5 +1,5 @@
 /* Archivio degli eventi passati: gli eventi vi passano da soli quando finiscono (vedi js/data/events.js) */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const list = document.getElementById('past-events-list');
   const past = NL.pastEvents();
 

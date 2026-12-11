@@ -1,5 +1,5 @@
-/* Genera le card dei membri a partire da NextLevel.members (vedi js/data/members.js) */
-window.NextLevel.ready(function (NL) {
+/* Genera le card dei membri a partire da Nexum.members (vedi js/data/members.js) */
+window.Nexum.ready(function (NL) {
   const grid = document.getElementById('members-list');
 
   const initials = name => name.split(/\s+/).slice(0, 2).map(w => w[0].toUpperCase()).join('');

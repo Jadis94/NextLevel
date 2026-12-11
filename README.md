@@ -1,6 +1,6 @@
-# Next Level
+# NEXUM
 
-Sito web istituzionale dell'associazione **Next Level**, una rete di professionisti che offre a studenti, laureandi, laureati e neolavoratori occasioni di networking, talk e formazione.
+Sito web istituzionale dell'associazione **NEXUM**, una rete di professionisti che offre a studenti, laureandi, laureati e neolavoratori occasioni di networking, talk e formazione.
 
 ## Indice
 
@@ -25,7 +25,7 @@ Il sito è composto da pagine statiche:
 | `pages/evento.html` | Pagina di dettaglio di un evento, selezionato tramite parametro (`pages/evento.html?id=<id>`). |
 | `pages/eventi-passati.html` | Archivio degli eventi conclusi (ogni evento vi passa da solo a fine evento). |
 | `pages/quiz.html` | Quiz "Qual è il tuo prossimo livello?": sei domande, risultato in tre livelli e invito a iscriversi. Le risposte non vengono salvate. Invito nella home (`#quiz`). |
-| `404.html` | Pagina mostrata per gli indirizzi inesistenti. Usa percorsi assoluti che partono da `/NextLevel/`: con un dominio proprio vanno cambiati in `/`. |
+| `404.html` | Pagina mostrata per gli indirizzi inesistenti. Usa percorsi assoluti che partono da `/nexum/`: con un dominio proprio vanno cambiati in `/`. |
 | `sitemap.xml`, `robots.txt` | Per i motori di ricerca. Aggiungere qui le nuove pagine e i nuovi eventi. |
 
 Il sito è bilingue (italiano e inglese) con **una sola versione di ogni pagina**: i testi stanno nei file `locales/it.po` e `locales/en.po` e la lingua si sceglie con il selettore IT/EN nel menu.
@@ -67,8 +67,8 @@ css/
   components/           Header, card, striscia scorrevole, footer, finestra privacy, pulsante "torna su"
   sections/             Stili specifici di ciascuna sezione (hero, about, audience, journey, events, event-detail, faq, contact, members)
 js/
-  data/                 Contenuti modificabili (ognuno espone i suoi dati su window.NextLevel)
-    site.js             Indirizzo email, modulo di iscrizione, nomi delle pagine (completa window.NextLevel)
+  data/                 Contenuti modificabili (ognuno espone i suoi dati su window.Nexum)
+    site.js             Indirizzo email, modulo di iscrizione, nomi delle pagine (completa window.Nexum)
     members.js          Elenco dei membri
     events.js           Struttura degli eventi (id, date, immagini, link): i testi sono in locales/*.po
     personas.js         Profili delle schede "Per te": voce e testo guida del modulo contatti (i testi sono in locales/*.po)
@@ -120,9 +120,9 @@ L'invio del modulo manda il messaggio **automaticamente per email** all'indirizz
 
 ## Convenzioni di sviluppo
 
-- I file JavaScript sono script classici (non moduli ES) e vengono caricati in ordine al termine di ogni pagina; `core/lang.js` va nell'`<head>`. `site.js` e `core/i18n.js` vanno caricati per primi (in quest'ordine), poi i file in `js/data/`. Gli script che usano testi o dati tradotti stanno dentro `NextLevel.ready(NL => { … })`, che parte quando i testi sono pronti.
+- I file JavaScript sono script classici (non moduli ES) e vengono caricati in ordine al termine di ogni pagina; `core/lang.js` va nell'`<head>`. `site.js` e `core/i18n.js` vanno caricati per primi (in quest'ordine), poi i file in `js/data/`. Gli script che usano testi o dati tradotti stanno dentro `Nexum.ready(NL => { … })`, che parte quando i testi sono pronti.
 - L'ordine delle importazioni in `css/main.css` è significativo: `core/reveal.css` e `core/accessibility.css` devono rimanere in coda.
-- I percorsi dei file nei dati (`js/data/*.js`, ad esempio `assets/members/foto.jpg`) si scrivono a partire dalla radice del sito; nel codice vanno passati da `NextLevel.url(...)`, che li risolve sia dalla home sia dalle pagine in `pages/`. Le pagine in `pages/` puntano a CSS, JS e immagini con `../`.
+- I percorsi dei file nei dati (`js/data/*.js`, ad esempio `assets/members/foto.jpg`) si scrivono a partire dalla radice del sito; nel codice vanno passati da `Nexum.url(...)`, che li risolve sia dalla home sia dalle pagine in `pages/`. Le pagine in `pages/` puntano a CSS, JS e immagini con `../`.
 - Gli stati dinamici sono espressi con classi con prefisso `is-` (ad esempio `is-active`, `is-visible`).
 - Le immagini vanno ottimizzate prima dell'inserimento, in particolare le fotografie dei membri e il logo.
 

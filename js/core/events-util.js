@@ -35,8 +35,8 @@
 
   NL.downloadIcs = e => {
     const lines = [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Next Level//Eventi//IT', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-      `UID:${e.id}@nextlevel`,
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//NEXUM//Eventi//IT', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
+      `UID:${e.id}@nexum`,
       `DTSTAMP:${icsDate(new Date())}`,
       `DTSTART:${icsDate(startOf(e))}`,
       `DTEND:${icsDate(endOf(e))}`,
@@ -54,4 +54,4 @@
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
-})(window.NextLevel);
+})(window.Nexum);

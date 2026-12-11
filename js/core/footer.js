@@ -1,1 +1,1 @@
-window.NextLevel.ready(() => { document.getElementById('footer-year').textContent = new Date().getFullYear(); });
+window.Nexum.ready(() => { document.getElementById('footer-year').textContent = new Date().getFullYear(); });

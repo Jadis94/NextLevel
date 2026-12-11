@@ -1,4 +1,4 @@
-# Testi del sito Next Level – italiano.
+# Testi del sito NEXUM – italiano.
 # Formato gettext: msgid = chiave (la stessa in it.po e en.po), msgstr = testo.
 # Le chiavi data-i18n nell'HTML puntano qui. Si modifica con un editor di testo o con Poedit.
 # Il testo può contenere HTML semplice (<em>, <strong>, <a>, <span>).
@@ -11,15 +11,15 @@ msgstr ""
 
 #: index.html
 msgid "home.meta.next-level-dove-il"
-msgstr "Next Level – Dove il talento incontra l'esperienza"
+msgstr "NEXUM Relazioni e Competenze – Dove il talento incontra l'esperienza"
 
 #: index.html
 msgid "home.meta.content-next-level-e-un"
-msgstr "Next Level è un'associazione che crea una rete di professionisti e ne porta l'esperienza a studenti, laureandi, laureati e neolavoratori: networking, talk e formazione."
+msgstr "NEXUM è un'associazione che crea una rete di professionisti e ne porta l'esperienza a studenti, laureandi, laureati e neolavoratori: networking, talk e formazione."
 
 #: index.html
 msgid "home.meta.content-next-level-dove-il"
-msgstr "Next Level – Dove il talento incontra l'esperienza"
+msgstr "NEXUM Relazioni e Competenze – Dove il talento incontra l'esperienza"
 
 #: index.html
 msgid "home.meta.content-una-rete-di-professionisti"
@@ -152,7 +152,7 @@ msgstr "Una rete di <em>professionisti</em> che condivide esperienza."
 
 #: index.html
 msgid "home.chi-siamo.next-level-nasce-con"
-msgstr "Next Level nasce con due scopi: creare una rete di professionisti e, attraverso quella rete, portare esperienza e competenze a chi sta costruendo il proprio percorso."
+msgstr "NEXUM nasce con due scopi: creare una rete di professionisti e, attraverso quella rete, portare esperienza e competenze a chi sta costruendo il proprio percorso."
 
 #: index.html
 msgid "home.chi-siamo.i-nostri-soci-sono"
@@ -180,7 +180,7 @@ msgstr "Soci e futuri professionisti"
 
 #: index.html
 msgid "home.chi-siamo.next-level"
-msgstr "Next Level"
+msgstr "NEXUM"
 
 #: index.html
 msgid "home.chi-siamo.networking-speech-formazione"
@@ -472,7 +472,7 @@ msgstr "Ideas. People. Impact."
 
 #: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html 404.html
 msgid "common.footer.next-level-associazione-dove"
-msgstr "© <span id=\"footer-year\"></span> Next Level – Associazione. Dove il talento incontra l'esperienza."
+msgstr "© <span id=\"footer-year\"></span> Associazione NEXUM Relazioni e Competenze. Dove il talento incontra l'esperienza."
 
 #: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html
 msgid "common.footer.informativa-sulla-privacy"
@@ -492,7 +492,7 @@ msgstr "Titolare del trattamento"
 
 #: index.html
 msgid "home.privacy.next-level-associazione-contatto"
-msgstr "Next Level (associazione). Contatto: <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+msgstr "Associazione NEXUM Relazioni e Competenze. Contatto: <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
 
 #: index.html
 msgid "home.privacy.dati-raccolti"
@@ -524,7 +524,7 @@ msgstr "Iscrizione agli eventi"
 
 #: index.html
 msgid "home.privacy.l-iscrizione-agli-eventi"
-msgstr "L'iscrizione agli eventi avviene tramite un modulo Google Forms, a cui si accede dal pulsante \"Iscriviti\". I dati che inserisci nel modulo (quelli richiesti dal modulo stesso) sono raccolti e conservati da Google, che agisce come fornitore del servizio per conto dell'associazione, e sono consultabili solo dai gestori di Next Level. Li usiamo esclusivamente per organizzare l'evento e comunicarti informazioni su di esso. Base giuridica: esecuzione della tua richiesta di partecipazione (art. 6.1.b GDPR). I dati di iscrizione sono conservati per il tempo necessario all'evento e non oltre 24 mesi, salvo tuo ulteriore consenso. Cliccando \"Iscriviti\" lasci questo sito e passi a Google: vale la loro informativa (<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>)."
+msgstr "L'iscrizione agli eventi avviene tramite un modulo Google Forms, a cui si accede dal pulsante \"Iscriviti\". I dati che inserisci nel modulo (quelli richiesti dal modulo stesso) sono raccolti e conservati da Google, che agisce come fornitore del servizio per conto dell'associazione, e sono consultabili solo dai gestori di NEXUM. Li usiamo esclusivamente per organizzare l'evento e comunicarti informazioni su di esso. Base giuridica: esecuzione della tua richiesta di partecipazione (art. 6.1.b GDPR). I dati di iscrizione sono conservati per il tempo necessario all'evento e non oltre 24 mesi, salvo tuo ulteriore consenso. Cliccando \"Iscriviti\" lasci questo sito e passi a Google: vale la loro informativa (<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>)."
 
 #: index.html
 msgid "home.privacy.conservazione"
@@ -576,23 +576,23 @@ msgstr "Torna su"
 
 #: pages/membri.html
 msgid "members.meta.membri-next-level"
-msgstr "Membri – Next Level"
+msgstr "Membri – NEXUM Relazioni e Competenze"
 
 #: pages/membri.html
 msgid "members.meta.content-le-persone-che-fanno"
-msgstr "Le persone che fanno parte di Next Level: professionisti e futuri professionisti che condividono esperienza con chi sta iniziando."
+msgstr "Le persone che fanno parte di NEXUM: professionisti e futuri professionisti che condividono esperienza con chi sta iniziando."
 
 #: pages/membri.html
 msgid "members.meta.content-membri-next-level"
-msgstr "Membri – Next Level"
+msgstr "Membri – NEXUM Relazioni e Competenze"
 
 #: pages/membri.html
 msgid "members.meta.content-le-persone-che-fanno-2"
-msgstr "Le persone che fanno parte di Next Level."
+msgstr "Le persone che fanno parte di NEXUM."
 
 #: pages/membri.html
 msgid "members.page-hero.le-persone-dietro-next"
-msgstr "Le persone dietro <em>Next Level.</em>"
+msgstr "Le persone dietro <em>NEXUM.</em>"
 
 #: pages/membri.html
 msgid "members.page-hero.professionisti-e-futuri-professionisti"
@@ -604,19 +604,19 @@ msgstr "Vuoi far parte della rete? Scrivici dalla pagina contatti."
 
 #: pages/membri.html pages/eventi-passati.html
 msgid "common.cta-band.unisciti-a-next-level"
-msgstr "Unisciti a Next Level <span class=\"btn-arrow\" aria-hidden=\"true\">→</span>"
+msgstr "Unisciti a NEXUM <span class=\"btn-arrow\" aria-hidden=\"true\">→</span>"
 
 #: pages/manifesto.html
 msgid "manifesto.meta.manifesto-next-level"
-msgstr "Manifesto – Next Level"
+msgstr "Manifesto – NEXUM Relazioni e Competenze"
 
 #: pages/manifesto.html
 msgid "manifesto.meta.content-il-manifesto-di-next"
-msgstr "Il manifesto di Next Level: una community di manager e professionisti che fa da ponte con le nuove generazioni. Idee, persone, impatto."
+msgstr "Il manifesto di NEXUM: una community di manager e professionisti che fa da ponte con le nuove generazioni. Idee, persone, impatto."
 
 #: pages/manifesto.html
 msgid "manifesto.meta.content-manifesto-next-level"
-msgstr "Manifesto – Next Level"
+msgstr "Manifesto – NEXUM Relazioni e Competenze"
 
 #: pages/manifesto.html
 msgid "manifesto.meta.content-una-community-di-manager"
@@ -628,7 +628,7 @@ msgstr "Una community di manager, <em>un ponte per i giovani.</em>"
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.next-level-e-una"
-msgstr "Next Level è una community di manager e professionisti. L'associazione esiste per riunirci e per fare da ponte con le nuove generazioni, favorendone la crescita professionale e personale attraverso l'incontro diretto con chi vive ogni giorno il mondo delle aziende, dell'innovazione e della leadership."
+msgstr "NEXUM è una community di manager e professionisti. L'associazione esiste per riunirci e per fare da ponte con le nuove generazioni, favorendone la crescita professionale e personale attraverso l'incontro diretto con chi vive ogni giorno il mondo delle aziende, dell'innovazione e della leadership."
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.idee"
@@ -640,7 +640,7 @@ msgstr "Una community di manager e professionisti"
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.siamo-una-rete-di"
-msgstr "Siamo una rete di manager e professionisti che condividono competenze, esperienze e relazioni. Il networking tra i soci è uno dei due pilastri di Next Level."
+msgstr "Siamo una rete di manager e professionisti che condividono competenze, esperienze e relazioni. Il networking tra i soci è uno dei due pilastri di NEXUM."
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.un-ponte-verso-i"
@@ -696,7 +696,7 @@ msgstr "Un ponte tra nuove generazioni e mondo professionale."
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.next-level-ideas-people"
-msgstr "Next Level · Ideas. People. Impact."
+msgstr "NEXUM · Ideas. People. Impact."
 
 #: pages/manifesto.html
 msgid "manifesto.manifesto.scarica-il-volantino-pdf"
@@ -708,19 +708,19 @@ msgstr "Ti riconosci in queste <em>idee?</em>"
 
 #: pages/contatti.html
 msgid "contact.meta.contatti-next-level"
-msgstr "Contatti – Next Level"
+msgstr "Contatti – NEXUM Relazioni e Competenze"
 
 #: pages/contatti.html
 msgid "contact.meta.content-scrivi-a-next-level"
-msgstr "Scrivi a Next Level: studenti, professionisti, università e aziende possono entrare nella rete e collaborare con noi."
+msgstr "Scrivi a NEXUM: studenti, professionisti, università e aziende possono entrare nella rete e collaborare con noi."
 
 #: pages/contatti.html
 msgid "contact.meta.content-contatti-next-level"
-msgstr "Contatti – Next Level"
+msgstr "Contatti – NEXUM Relazioni e Competenze"
 
 #: pages/contatti.html
 msgid "contact.meta.content-scrivici-per-entrare-nella"
-msgstr "Scrivici per entrare nella rete di Next Level."
+msgstr "Scrivici per entrare nella rete di NEXUM."
 
 #: pages/contatti.html 404.html
 msgid "common.page-hero.contatti"
@@ -760,7 +760,7 @@ msgstr "Ti spieghiamo come entrare, partecipare o proporre un talk."
 
 #: pages/contatti.html
 msgid "contact.contatti.scarica-il-volantino-di"
-msgstr "Scarica il volantino di Next Level (PDF)"
+msgstr "Scarica il volantino di NEXUM (PDF)"
 
 #: pages/contatti.html
 msgid "contact.contatti.nome-e-cognome"
@@ -848,31 +848,31 @@ msgstr "Copia indirizzo email"
 
 #: pages/evento.html
 msgid "event.meta.evento-next-level"
-msgstr "Evento – Next Level"
+msgstr "Evento – NEXUM Relazioni e Competenze"
 
 #: pages/evento.html
 msgid "event.meta.content-dettagli-e-informazioni-sugli"
-msgstr "Dettagli e informazioni sugli eventi di Next Level."
+msgstr "Dettagli e informazioni sugli eventi di NEXUM."
 
 #: pages/evento.html
 msgid "event.meta.content-evento-next-level"
-msgstr "Evento – Next Level"
+msgstr "Evento – NEXUM Relazioni e Competenze"
 
 #: pages/eventi-passati.html
 msgid "past.meta.eventi-passati-next-level"
-msgstr "Eventi passati – Next Level"
+msgstr "Eventi passati – NEXUM Relazioni e Competenze"
 
 #: pages/eventi-passati.html
 msgid "past.meta.content-l-archivio-degli-eventi"
-msgstr "L'archivio degli eventi di Next Level: foto, riepiloghi e materiali degli incontri passati."
+msgstr "L'archivio degli eventi di NEXUM: foto, riepiloghi e materiali degli incontri passati."
 
 #: pages/eventi-passati.html
 msgid "past.meta.content-eventi-passati-next-level"
-msgstr "Eventi passati – Next Level"
+msgstr "Eventi passati – NEXUM Relazioni e Competenze"
 
 #: pages/eventi-passati.html
 msgid "past.meta.content-l-archivio-degli-eventi-2"
-msgstr "L'archivio degli eventi di Next Level."
+msgstr "L'archivio degli eventi di NEXUM."
 
 #: pages/eventi-passati.html 404.html
 msgid "common.page-hero.eventi-passati"
@@ -884,7 +884,7 @@ msgstr "Gli incontri che <em>abbiamo fatto.</em>"
 
 #: pages/eventi-passati.html
 msgid "past.page-hero.foto-riepiloghi-e-materiali"
-msgstr "Foto, riepiloghi e materiali degli eventi di Next Level. Ogni evento arriva qui da solo, appena si conclude."
+msgstr "Foto, riepiloghi e materiali degli eventi di NEXUM. Ogni evento arriva qui da solo, appena si conclude."
 
 #: pages/eventi-passati.html
 msgid "past.past-events.cerchi-i-prossimi-appuntamenti"
@@ -896,7 +896,7 @@ msgstr "Vai agli eventi in programma →"
 
 #: 404.html
 msgid "notfound.meta.pagina-non-trovata-next"
-msgstr "Pagina non trovata – Next Level"
+msgstr "Pagina non trovata – NEXUM Relazioni e Competenze"
 
 #: 404.html
 msgid "notfound.not-found.errore-404"
@@ -924,7 +924,7 @@ msgstr "Chi siamo"
 
 #: 404.html
 msgid "notfound.not-found.le-persone-di-next"
-msgstr "Le persone di Next Level"
+msgstr "Le persone di NEXUM"
 
 #: 404.html
 msgid "notfound.not-found.l-archivio"
@@ -1078,13 +1078,13 @@ msgid "event.aperitivo-introduttivo.title"
 msgstr "Aperitivo introduttivo dell'associazione"
 
 msgid "event.aperitivo-introduttivo.summary"
-msgstr "Una serata per conoscersi, fare networking e confrontarsi direttamente sulle idee e sugli obiettivi di Next Level. Evento aperto a tutti."
+msgstr "Una serata per conoscersi, fare networking e confrontarsi direttamente sulle idee e sugli obiettivi di NEXUM. Evento aperto a tutti."
 
 msgid "event.aperitivo-introduttivo.where"
 msgstr "Triplo Cocktail Bar – Via Chiabrera 84, Roma"
 
 msgid "event.aperitivo-introduttivo.description.0"
-msgstr "Next Level inaugura le proprie attività con un aperitivo introduttivo, pensato come momento di incontro, networking e confronto sulle idee e sugli obiettivi dell'associazione. La partecipazione è aperta a tutti."
+msgstr "NEXUM inaugura le proprie attività con un aperitivo introduttivo, pensato come momento di incontro, networking e confronto sulle idee e sugli obiettivi dell'associazione. La partecipazione è aperta a tutti."
 
 msgid "event.aperitivo-introduttivo.description.1"
 msgstr "L'evento si svolge presso il Triplo Cocktail Bar, in una sala interamente riservata: un contesto informale, ideale per conoscersi e scambiare opinioni."
@@ -1125,10 +1125,10 @@ msgstr "Aperitivo a 15 € a persona: 1 cocktail e 4 tapas"
 # ===== Quiz "Qual è il tuo prossimo livello?" (pages/quiz.html e invito nella home) =====
 
 msgid "quiz.meta.title"
-msgstr "Quiz: qual è il tuo prossimo livello? – Next Level"
+msgstr "Quiz: qual è il tuo prossimo livello? – NEXUM Relazioni e Competenze"
 
 msgid "quiz.meta.description"
-msgstr "Sei domande, mezzo minuto: scopri a che punto sei con carriera, competenze e rete, e come salire di livello con Next Level."
+msgstr "Sei domande, mezzo minuto: scopri a che punto sei con carriera, competenze e rete, e come salire di livello con NEXUM."
 
 msgid "quiz.hero.eyebrow"
 msgstr "Quiz"
@@ -1188,7 +1188,7 @@ msgid "js.quizShare"
 msgstr "Condividi il risultato"
 
 msgid "js.quizShareText"
-msgstr "Al quiz di Next Level sono «{level}». E tu, qual è il tuo prossimo livello?"
+msgstr "Al quiz di NEXUM sono «{level}». E tu, qual è il tuo prossimo livello?"
 
 msgid "js.quizCopied"
 msgstr "Testo copiato ✓"

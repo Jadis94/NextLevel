@@ -1,6 +1,6 @@
 /* Conto alla rovescia verso il prossimo evento (il primo in programma in js/data/events.js).
    Se non ci sono eventi futuri la fascia resta nascosta. */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const band = document.getElementById('countdown');
   const next = NL.upcomingEvents()[0];
   if (!band || !next) return;

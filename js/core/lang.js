@@ -2,7 +2,7 @@
    Ordine di priorità: ?lang=it|en nell'indirizzo, scelta salvata con il selettore IT/EN,
    lingua del browser (italiano se è italiano, altrimenti inglese). */
 (function () {
-  const NL = window.NextLevel = window.NextLevel || {};
+  const NL = window.Nexum = window.Nexum || {};
   let lang = 'it';
 
   try {

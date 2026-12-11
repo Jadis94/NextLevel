@@ -1,5 +1,5 @@
 /* Frasi a rotazione con puntini di navigazione */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const quote = document.getElementById('quote-text');
   const dots = document.getElementById('quote-dots');
   let current = 0;

@@ -1,6 +1,6 @@
 /* Modulo contatti: controlla i campi e invia il messaggio via email in automatico (servizio Web3Forms).
    Se l'invio non riesce, propone di usare il programma di posta con un'email già strutturata. */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const form = document.getElementById('contact-form');
   const success = document.getElementById('form-success');
   const submitBtn = document.getElementById('contact-submit');
@@ -58,14 +58,14 @@ window.NextLevel.ready(function (NL) {
   });
 
   function buildSubject({ name, role }) {
-    return `[Next Level] Nuova richiesta di contatto – ${name} (${role})`;
+    return `[NEXUM] Nuova richiesta di contatto – ${name} (${role})`;
   }
 
   function buildBody({ name, email, phone, role, org, message }) {
     const sentAt = new Date().toLocaleString('it-IT', { dateStyle: 'long', timeStyle: 'short' });
     return [
       'NUOVA RICHIESTA DI CONTATTO',
-      'Ricevuta dal sito Next Level',
+      'Ricevuta dal sito NEXUM',
       '',
       SEPARATOR,
       'DATI DI CONTATTO',

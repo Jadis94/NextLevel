@@ -32,7 +32,7 @@
       const script = document.createElement('script');
       script.src = NL.url('locales/' + NL.lang + '.js');
       script.onload = () => {
-        const texts = (window.NextLevelTexts || {})[NL.lang];
+        const texts = (window.NexumTexts || {})[NL.lang];
         if (texts) dict = texts; else failed = true;
         resolve();
       };
@@ -141,4 +141,4 @@
   });
 
   NL.ready = fn => ready.then(() => fn(NL));
-})(window.NextLevel);
+})(window.Nexum);

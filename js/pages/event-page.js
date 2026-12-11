@@ -1,12 +1,12 @@
 /* Pagina di dettaglio di un evento: evento.html?id=<id> (dati in js/data/events.js) */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const t = NL.t;
   const container = document.getElementById('event-detail');
   const id = new URLSearchParams(location.search).get('id');
   const event = NL.events.find(e => e.id === id);
 
   if (!event) {
-    document.title = t('notFoundTitle') + ' – Next Level';
+    document.title = t('notFoundTitle') + ' – NEXUM Relazioni e Competenze';
     container.innerHTML = `
       <div class="container">
         <h1>${t('notFoundTitle')}</h1>
@@ -17,7 +17,7 @@ window.NextLevel.ready(function (NL) {
   }
 
   const past = NL.isPast(event);
-  document.title = `${event.title} – Next Level`;
+  document.title = `${event.title} – NEXUM Relazioni e Competenze`;
 
   const facts = event.facts.map(f => `
     <div>

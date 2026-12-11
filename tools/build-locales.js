@@ -29,8 +29,8 @@ function parsePo(text) {
 function render(lang) {
   const dict = parsePo(fs.readFileSync(path.join(root, 'locales', lang + '.po'), 'utf8'));
   return `/* GENERATO da tools/build-locales.js a partire da ${lang}.po: non modificare a mano. */\n` +
-    `window.NextLevelTexts = window.NextLevelTexts || {};\n` +
-    `window.NextLevelTexts.${lang} = ${JSON.stringify(dict, null, 1).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n`;
+    `window.NexumTexts = window.NexumTexts || {};\n` +
+    `window.NexumTexts.${lang} = ${JSON.stringify(dict, null, 1).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n`;
 }
 
 module.exports = { parsePo, render, LANGS, root };

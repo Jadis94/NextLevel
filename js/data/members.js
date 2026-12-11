@@ -1,6 +1,6 @@
 /* Membri (pagina membri.html). La foto è facoltativa: se il file manca si vedono le iniziali.
    Per aggiungere una foto, salva l'immagine in assets/members/ con il nome indicato in "photo". */
-window.NextLevel.members = [
+window.Nexum.members = [
   {
     name: 'Luca De Silvestris',
     company: 'Poste Italiane',

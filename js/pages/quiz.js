@@ -2,7 +2,7 @@
    Sei domande, due per ciascuna dimensione (carriera, competenze, rete), tre risposte da 0 a 2 punti.
    Domande, risposte e risultati sono in locales/*.po: quiz.q.N.title, quiz.q.N.a.M, quiz.result.L.*, quiz.tip.*.
    Tutto avviene nel browser: le risposte non vengono salvate né inviate. */
-window.NextLevel.ready(function (NL) {
+window.Nexum.ready(function (NL) {
   const t = NL.t;
   const fmt = (text, values) => text.replace(/\{(\w+)\}/g, (m, k) => values[k]);
 

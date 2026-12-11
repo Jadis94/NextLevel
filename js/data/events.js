@@ -9,10 +9,10 @@
                  Le foto di ogni evento stanno in assets/eventi/<id>/ (foto-01.jpeg, foto-02.jpeg, …)
      facts       una voce per ogni scheda informativa, nello stesso ordine dei testi event.<id>.fact.N.…;
                  si indica solo l'indirizzo (url) delle schede che hanno un link
-     register    modulo di iscrizione (facoltativo: se manca si usa NextLevel.registerUrl)
+     register    modulo di iscrizione (facoltativo: se manca si usa Nexum.registerUrl)
    Per un evento passato si possono aggiungere nei .po i paragrafi event.<id>.recap.0, .1, …
    e qui gallery (lista di percorsi in assets/eventi/<id>/) e slides (lista di { label, url }). */
-window.NextLevel.events = [
+window.Nexum.events = [
   {
     id: 'aperitivo-introduttivo',
     start: '2026-12-04T18:30:00+01:00',
